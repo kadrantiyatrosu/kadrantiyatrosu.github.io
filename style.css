@@ -1,0 +1,47 @@
+/* Kadran Tiyatrosu — the channel's small public site (GitHub Pages). Navy night with stars and the gold dial;
+   cream paper when the reader's system is light. One column, so it reads the same on a phone. */
+:root {
+  --zemin: #0f1a3a; --zemin2: #16244d; --yazi: #f4ead2; --soluk: #c9bea4; --altin: #e9b04f; --kizil: #c2412f;
+  --kart: rgba(255, 247, 218, .06); --cizgi: rgba(233, 176, 79, .35);
+}
+@media (prefers-color-scheme: light) {
+  :root { --zemin: #f6ecd6; --zemin2: #efe0bf; --yazi: #22264a; --soluk: #5a5470; --altin: #9a2a20; --kizil: #9a2a20;
+          --kart: rgba(34, 38, 74, .05); --cizgi: rgba(154, 42, 32, .3); }
+}
+* { box-sizing: border-box; }
+html { background: var(--zemin); }
+body {
+  margin: 0; min-height: 100vh; color: var(--yazi);
+  font: 17px/1.6 Georgia, 'Times New Roman', serif;
+  background:
+    radial-gradient(1.5px 1.5px at 12% 18%, rgba(255,240,200,.55) 50%, transparent 51%),
+    radial-gradient(1px 1px at 68% 12%, rgba(255,240,200,.45) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 84% 42%, rgba(255,240,200,.4) 50%, transparent 51%),
+    radial-gradient(1px 1px at 28% 64%, rgba(255,240,200,.35) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 52% 86%, rgba(255,240,200,.3) 50%, transparent 51%),
+    radial-gradient(ellipse at 50% 0%, var(--zemin2), var(--zemin) 70%);
+  background-size: 340px 340px, 280px 280px, 410px 410px, 300px 300px, 360px 360px, 100% 100%;
+}
+@media (prefers-color-scheme: light) { body { background: radial-gradient(ellipse at 50% 0%, var(--zemin2), var(--zemin) 70%); } }
+main { max-width: 44rem; margin: 0 auto; padding: 3rem 1.25rem 2rem; }
+header { text-align: center; margin-bottom: 2rem; }
+header img { width: 9.5rem; height: 9.5rem; border-radius: 50%; box-shadow: 0 0 3rem rgba(244, 167, 66, .35); }
+h1 { font-size: 2.6rem; line-height: 1.1; margin: 1rem 0 .3rem; letter-spacing: .01em; }
+h2 { color: var(--altin); font-size: 1.35rem; margin: 2.2rem 0 .6rem; }
+h3 { font-size: 1.05rem; margin: 1.4rem 0 .3rem; }
+.slogan { font-style: italic; color: var(--altin); font-size: 1.2rem; margin: 0; }
+.tarih { color: var(--soluk); font-size: .9rem; }
+a { color: var(--altin); text-underline-offset: .18em; }
+a:focus-visible { outline: 2px solid var(--altin); outline-offset: 3px; border-radius: 3px; }
+.kart { background: var(--kart); border: 1px solid var(--cizgi); border-radius: 14px; padding: 1.1rem 1.3rem; margin: 1.2rem 0; }
+.baglantilar { display: flex; flex-wrap: wrap; gap: .6rem; justify-content: center; padding: 0; margin: 1.4rem 0 0; list-style: none; }
+.baglantilar a { display: inline-block; padding: .45rem 1rem; border: 1px solid var(--cizgi); border-radius: 999px; text-decoration: none; }
+.baglantilar a:hover { background: var(--kart); }
+ul { padding-left: 1.2rem; }
+li + li { margin-top: .25rem; }
+.baglantilar li + li { margin-top: 0; }
+.kart h2 { margin-top: .2rem; }
+.dil { border-top: 1px solid var(--cizgi); margin-top: 2.6rem; padding-top: .4rem; }
+footer { text-align: center; color: var(--soluk); font-size: .9rem; margin-top: 3rem; }
+footer a { margin: 0 .4rem; }
+@media (max-width: 30rem) { body { font-size: 16px; } h1 { font-size: 2.1rem; } main { padding-top: 2rem; } }
